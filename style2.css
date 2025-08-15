@@ -1,0 +1,11 @@
+.subform{
+    margin: 20px 0;
+}
+
+.subform label {
+    width: 100%;
+}
+
+.subform .validator-hint {
+    text-align: left;
+}
